@@ -27,7 +27,7 @@ Este perfil apresenta a evolução técnica do meu portfólio público:
 ---
 
 ## 📫 Vamos nos conectar?
-* **LinkedIn**: [Seu Link do LinkedIn aqui]
+* **LinkedIn**: (https://www.linkedin.com/in/silvestre-arocha/)
 * **Localização**: São Paulo, Brasil.
 ---
 > *“Transformando dados brutos em decisões estratégicas para o comércio global.”*
